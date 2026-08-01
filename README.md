@@ -1,2 +1,2 @@
-# Repository-name-autocar
+autocar
 Description: AutoCar - Car Photo Sharing Platform
